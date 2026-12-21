@@ -1,5 +1,5 @@
 import telebot
-API_TOKEN = "9020278658:AAExsJnzyMk7jSMoJJo1qEVkRd3TxyLwaSQ"
+API_TOKEN = "9020278658:AAExsJnzYMk7jSMOjJo1qEVkRd3TXyLwaSQ"
 bot = telebot.TeleBot(API_TOKEN)
 
 
